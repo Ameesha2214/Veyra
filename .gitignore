@@ -1,0 +1,39 @@
+# Settings and secrets
+.env
+.env.*
+.env*
+!.env.example
+.vercel
+supabase/.temp
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+client_secret*.json
+credentials*.json
+
+# Packages and build output
+node_modules
+.next
+out
+build
+dist
+coverage
+next-env.d.ts
+*.tsbuildinfo
+*.log
+
+# Real bank data: statements, exports and emails. The PRD is the only PDF that belongs here.
+*.pdf
+!/Veyra PRD.pdf
+*.csv
+*.xls
+*.xlsx
+*.ofx
+*.qif
+*.eml
+*.mbox
+statements/
+.prd-files/
+backups/

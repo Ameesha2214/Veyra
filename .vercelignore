@@ -1,0 +1,7 @@
+*.pdf
+tests
+supabase
+AGENTS.md
+README.md
+.env*
+PRD-TEST-REPORT.md
